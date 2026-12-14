@@ -1,0 +1,4 @@
+The PNG files in this folder are generated result snapshots from the supplied SQLite database.
+For authentic application screenshots, open ecommerce.db in DB Browser for SQLite, run the corresponding
+query from sql/task3_analysis.sql, and capture the SQL editor plus results grid using Windows Snipping Tool
+(Win+Shift+S). Do not describe generated snapshots as screenshots from a specific SQL application.

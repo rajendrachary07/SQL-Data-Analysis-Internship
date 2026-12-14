@@ -1,0 +1,2 @@
+id,parent,notused,detail
+3,0,0,SEARCH orders USING INDEX idx_orders_customer_id (customer_id=?)
